@@ -38,4 +38,5 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <catalogs>Catalog.СправочникЙоу</catalogs>
 </mdclass:Configuration>
